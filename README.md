@@ -1,24 +1,37 @@
 <h1 align="center"> <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> </h1>
  <h1 align="center"> I'm Islam Baidaq</h1>
-<h3 align="center">Senior Solution Architect - FrontEnd Engineering @ Vodafone  </h3>
-<p align="center">FrontEnd Development Instructor @ Ministry of Communication and Technology (ITI) Egypt </p>
+<h3 align="center">Technical Lead | Software Engineering | Architecture @ Vodafone  </h3>
 
 <hr />
 
 
-- 💬 Ask me about **JavaScript , Es6 , TypeScript ,  OOP JS  , React.js , Redux,  Next.js ,  VueJs , Vuex  ,  Angular +2  , React Query , Ngrx ,  TailwindCss , QuasarJs , Nuxtjs , VueBootstrap**
-  
-- 💬 DevOps knowlodge **Docker , CICD and Jenkins**
+🛠️ Technical Expertise
 
-- 📫 How to reach me **Islam.baidaq@gmail.com**
+Software Engineering & Architecture
 
-- Latest :
-  
-  ![image](https://github.com/engislam95/engIslam95/assets/37150151/ef1a6a82-c3bb-4c1f-8777-2a4957be0ba0)
+Software Design · System Architecture · Technical Leadership · Code Quality · Performance Optimization · API Integration
+
+## Frontend Engineering
+
+JavaScript · TypeScript · React · Next.js · Redux Toolkit · Vue.js · Angular · Tailwind CSS
+
+## Backend & Integration
+
+Python · FastAPI · Node.js · REST APIs
+
+## DevOps & Delivery
+
+Docker · Jenkins · CI/CD · Git · GitHub Actions · Software Delivery
+
+## AI & Emerging Technologies
+
+AI-powered Applications · Local AI · Ai harness · MCP · Custom Agents
 
 
-- 📝 I regularly write articles on [medium.com/@islam.baidaq](https://islam-baidaq.medium.com)
 
+📫 Connect With Me
+
+ **Islam.baidaq@gmail.com**
 
 
 
